@@ -1,0 +1,58 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>TTD Ticket Booking</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>TTD Ticket Booking</h1>
+    <nav>
+      <a href="#login">Login</a>
+      <a href="#slots">Slots</a>
+      <a href="#bookings">My Bookings</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="login">
+      <h2>Login</h2>
+      <form id="loginForm">
+        <input type="email" placeholder="Email" id="email" required />
+        <input type="password" placeholder="Password" id="password" required />
+        <button type="submit">Login</button>
+      </form>
+      <p id="loginMsg"></p>
+    </section>
+
+    <section id="slots">
+      <h2>Available Slots</h2>
+      <div class="filters">
+        <input type="date" id="dateFilter" />
+        <select id="typeFilter">
+          <option value="">All types</option>
+          <option value="darshan">Darshan</option>
+          <option value="seva">Seva</option>
+        </select>
+        <button id="fetchSlots">Search</button>
+      </div>
+      <table id="slotsTable">
+        <thead>
+          <tr><th>Date</th><th>Time</th><th>Type</th><th>Price</th><th>Remaining</th><th>Action</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+
+    <section id="bookings">
+      <h2>My Bookings</h2>
+      <ul id="bookingList"></ul>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
